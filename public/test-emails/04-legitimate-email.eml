@@ -1,0 +1,29 @@
+From: "GitHub" <noreply@github.com>
+To: developer@example.com
+Subject: [GitHub] Your pull request was merged
+Date: Mon, 28 Jun 2026 14:32:10 +0000
+Message-ID: <pr-merged-88821@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Received: from smtp.github.com ([192.30.252.193]) by mx.example.com
+Received-SPF: pass (github.com designates 192.30.252.193 as permitted sender)
+Authentication-Results: mx.example.com;
+  spf=pass smtp.mailfrom=github.com;
+  dkim=pass header.d=github.com;
+  dmarc=pass header.from=github.com
+
+Hi developer,
+
+Your pull request #1247 "Fix authentication bug in OAuth flow" was merged into main by maintainer.
+
+Repository: myorg/myproject
+Branch: fix/oauth-redirect
+Merged by: maintainer
+Commits: 3
+
+View the merged pull request:
+https://github.com/myorg/myproject/pull/1247
+
+---
+You're receiving this because you authored the pull request.
+Unsubscribe: https://github.com/settings/notifications
