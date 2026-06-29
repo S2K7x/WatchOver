@@ -1,0 +1,33 @@
+From: "John Mitchell - CEO" <jmitchell@company-corp.net>
+To: finance@targetcompany.com
+Subject: Urgent wire transfer needed today
+Date: Mon, 28 Jun 2026 08:45:01 +0000
+Message-ID: <ceo-wire-001@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Received: from mail.gmail.com ([209.85.220.41]) by mx.targetcompany.com
+Received-SPF: pass (gmail.com)
+Authentication-Results: mx.targetcompany.com;
+  spf=pass smtp.mailfrom=gmail.com;
+  dkim=pass header.d=gmail.com;
+  dmarc=fail header.from=company-corp.net
+Reply-To: john.mitchell.ceo@gmail.com
+
+Hi,
+
+I need you to process an urgent wire transfer today. I'm currently in a meeting and cannot be reached by phone.
+
+Please wire $87,500 USD to the following account immediately:
+
+Bank: First National Bank
+Account Name: Meridian Consulting LLC
+Account Number: 4521789632
+Routing Number: 021000089
+Reference: Invoice INV-2026-0441
+
+This is time sensitive and must be completed before 3pm EST. Do not discuss this with anyone else in the office, I will explain everything when I return.
+
+Please confirm by reply email once the transfer is done.
+
+John Mitchell
+Chief Executive Officer
